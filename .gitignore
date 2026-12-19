@@ -1,0 +1,11 @@
+*.exe
+*.dll
+*.pdb
+*.lnk
+*.log
+*.tmp
+*.tmp.*
+/last-stable-window.txt
+/preview/
+/assets/*
+!/assets/README.md
